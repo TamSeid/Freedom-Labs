@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "ru_195",
+    "question": "Выполните вычитание.\n\\(-3\\frac23-(-\\frac45)\\)",
+    "options": {
+      "A": "\\(-4\\frac7{15}\\)",
+      "B": "\\(2\\frac{13}{15}\\)",
+      "C": "\\(-3\\frac7{15}\\)",
+      "D": "\\(-2\\frac{13}{15}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_892",
+    "question": "Возведите выражение в квадрат.\n\\(0,2a – 5y\\)",
+    "options": {
+      "A": "\\(0,2a^2 – ay + 5y^2\\)",
+      "B": "\\(0,04a^2 – 2ay + 25y^2\\)",
+      "C": "\\(0,04a^2 + 2ay + 25y^2\\)",
+      "D": "\\(0,04a^2 – 25y^2\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_005",
+    "question": "Решите уравнение.\n\\(2x^2-6x+\\sqrt{x^2-3x+6}+2=0\\)",
+    "options": {
+      "A": "\\(-2;4\\)",
+      "B": "\\(2;4\\)",
+      "C": "\\(1;2\\)",
+      "D": "\\(-1;3\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_969",
+    "question": "Упростите дробь.\n\\(\\frac{\\sqrt{15x}-\\sqrt5}{3x-1}\\)",
+    "options": {
+      "A": "\\(\\frac{\\sqrt5}{\\sqrt{3x}+1}\\)",
+      "B": "\\(\\frac{\\sqrt5}{\\sqrt{3x}-1}\\)",
+      "C": "\\(\\sqrt3+\\sqrt5\\)",
+      "D": "\\(\\sqrt{5x}-\\sqrt5\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_343",
+    "question": "Вычислите.\n\\(arctg1+arccos(-\\frac12)+arcsin(-\\frac12)\\)",
+    "options": {
+      "A": "\\(0\\)",
+      "B": "\\(\\frac{3\\pi}4\\)",
+      "C": "\\(\\frac{\\pi}4\\)",
+      "D": "\\(\\frac{5\\pi}4\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_759",
+    "question": "Найдите производную функции.\n\\(y = sin {x^3}\\cdot cos {x^2}\\)",
+    "options": {
+      "A": "\\(3x sin{x^2}\\cdot sin{x^2}\\cdot cosx\\)",
+      "B": "\\({2{x^2}cos {x^4}\\cdot cos {x^2} - 3x sin{x^3}\\cdot sin{x^2}}\\)",
+      "C": "\\({3{x^2}cos {x^3}\\cdot cos {x^2} - 2x sin{x^3}\\cdot sin{x^2}}\\)",
+      "D": "\\( sin{x^3}\\cdot sin{x^2}\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_924",
+    "question": "Найдите значение выражения \\(\\frac{1}{(a+b)^2}\\)(\\(\\frac{1}{a^2}\\) + \\(\\frac{1}{b^2}\\)) + \\(\\frac{2}{(a+b)^3}\\)(\\(\\frac{1}{a}\\) + \\(\\frac{1}{b}\\)), при a = 0,25, b = 4.",
+    "options": {
+      "A": "\\(1\\)",
+      "B": "\\(2\\)",
+      "C": "\\(\\frac14\\)",
+      "D": "\\(\\frac12\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_210",
+    "question": "Упростите выражение.\n\\(tgx-ctgx\\)",
+    "options": {
+      "A": "\\(ctg2x\\)",
+      "B": "\\(tg2x\\)",
+      "C": "\\(sinx\\)",
+      "D": "\\(-2ctg2x\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_713",
+    "question": "Решите уравнение: \\(2cos(\\frac{3\\pi}2-2x)=1\\)",
+    "options": {
+      "A": "\\((-1)^{k+1}\\cdot \\frac\\pi{6}+\\frac{\\pi k}2,\\;k\\in Z\\)",
+      "B": "\\((-1)^k\\cdot \\frac\\pi{12}+\\frac{\\pi k}2,\\;k\\in Z\\)",
+      "C": "\\((-1)^{k+1}\\cdot \\frac\\pi{12}+\\pi k,\\;k\\in Z\\)",
+      "D": "\\((-1)^{k+1}\\cdot \\frac\\pi{12}+\\frac{\\pi k}2,\\;k\\in Z\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_150",
+    "question": "Сумма первого и пятого членов возрастающей арифметической прогрессии равна 14, а произведение второго и четвертого ее членов равно 45. Найдите шестой член этой прогрессии.",
+    "options": {
+      "A": "\\(9\\)",
+      "B": "\\(11\\)",
+      "C": "\\(16\\)",
+      "D": "\\(13\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_775",
+    "question": "Высота правильной треугольной пирамиды равна \\(2\\sqrt3\\;см,\\) радиус окружности, описанной около ее основания, равен 4 см. Найдите площадь боковой поверхности пирамиды.",
+    "options": {
+      "A": "\\(108\\sqrt3\\;см^2\\)",
+      "B": "\\(12\\sqrt3\\;см^2\\)",
+      "C": "\\(24\\sqrt3\\;см^2\\)",
+      "D": "\\(216\\;см^2\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_272",
+    "question": "Найдите общий вид первообразных функции.\n\\(f\\left( x \\right)=\\frac{{{x}^{2}}}{{{x}^{2}}+1}\\)",
+    "options": {
+      "A": "\\(F\\left( x \\right)=x-arctgx+C\\)",
+      "B": "\\(F\\left( x \\right)=x+arcctgx+C\\)",
+      "C": "\\(F\\left( x \\right)=x^2-\\frac12arcctgx+C\\)",
+      "D": "\\(F\\left( x \\right)=x^2+arctgx+C\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_769",
+    "question": "Ре­ши­те си­сте­му урав­не­ний.\n\\(\\left\\{ \\begin{array}{l}x(y+1)=16\\\\ \\frac{x}{y+1}=4 \\\\ \\end{array} \\right.\\)",
+    "options": {
+      "A": "\\((8;1),(-8;-3)\\)",
+      "B": "\\((13;2),(-4;-8)\\)",
+      "C": "\\((11;3),(-11;-3)\\)",
+      "D": "\\((8;1),(-16;-6)\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_559",
+    "question": "Один из двух внутренних односторонних углов при параллельных прямых и секущей составляет 80% другого. Найти больший из этих углов.",
+    "options": {
+      "A": "45\\(^\\circ\\)",
+      "B": "100\\(^\\circ\\)",
+      "C": "120\\(^\\circ\\)",
+      "D": "90\\(^\\circ\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_186",
+    "question": "Решите систему неравенств: \\(\\begin{cases} \\frac{x+1}{log_2(x-1)}>0, \\\\ log_{11}(x^2+7)<log_{11}(6x-1) \\end{cases}\\)",
+    "options": {
+      "A": "(0; 4]",
+      "B": "(2; 4)",
+      "C": "(4; +∞)",
+      "D": "(2; +∞)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_819",
+    "question": "Найдите область определения функции.\n\\(y=\\ln(7- |x+2| )\\)",
+    "options": {
+      "A": "\\((5;+\\infty)\\)",
+      "B": "\\((-9;5)\\)",
+      "C": "\\((-4;9)\\)",
+      "D": "\\((-\\infty;-9)\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_914",
+    "question": "Выполните действие.\n\\(\\frac37+x+\\frac47-x\\)",
+    "options": {
+      "A": "\\(1\\)",
+      "B": "\\(2\\)",
+      "C": "\\(-1\\)",
+      "D": "\\(0\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_757",
+    "question": "Решите уравнение.\n\\(\\frac{x(x+6)}2-\\frac{x(x+14)}3-\\frac{x^2+1}6=0\\)",
+    "options": {
+      "A": "\\(x=10\\)",
+      "B": "\\(x=0,1\\)",
+      "C": "\\(x= –0,1\\)",
+      "D": "\\(x=1\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_173",
+    "question": "Вычислите.\n\\(\\frac{2cos40°-cos20°}{sin20°}\\)",
+    "options": {
+      "A": "\\(-\\sqrt3\\)",
+      "B": "\\(\\sqrt3\\)",
+      "C": "\\(0\\)",
+      "D": "\\(1\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_530",
+    "question": "Вычислите:  \\(\\frac{72^{2k+1}}{6^{6k}\\cdot9^{1-k}}\\)",
+    "options": {
+      "A": "4",
+      "B": "8",
+      "C": "\\(6^{3k-1}\\)",
+      "D": "\\(2^{6k}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_262",
+    "question": "Куб какого числа равен \\(0,064\\)",
+    "options": {
+      "A": "\\(0,5\\)",
+      "B": "\\(0,8\\)",
+      "C": "\\(0,2\\)",
+      "D": "\\(0,4\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_463",
+    "question": "Вычислите.\n\\(\\frac{sinα+cosα}{sinα-cosα}, \\ если \\ tgα=3\\)",
+    "options": {
+      "A": "\\(-5\\)",
+      "B": "\\(3\\)",
+      "C": "\\(2\\)",
+      "D": "\\(5\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_862",
+    "question": "Выразите \\(210°\\) в радианах.",
+    "options": {
+      "A": "\\(\\frac{7\\pi}6\\)",
+      "B": "\\(\\frac{5\\pi}6\\)",
+      "C": "\\(\\frac{5\\pi}3\\)",
+      "D": "\\(\\frac{4\\pi}3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_727",
+    "question": "Выполните умножение.\n\\(\\frac{x^4}{y^3}\\cdot\\frac{y^2}{x^3}\\)",
+    "options": {
+      "A": "\\(\\frac{y}{x}\\)",
+      "B": "\\(\\frac{x}{y}\\)",
+      "C": "\\(\\frac1{y}\\)",
+      "D": "\\(x\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_705",
+    "question": "Найдите \\(f'(1),\\) если \\(f(x)=7+x-5lnx\\)",
+    "options": {
+      "A": "–3",
+      "B": "–4",
+      "C": "4",
+      "D": "0"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_506",
+    "question": "Решите уравнение.\n\\(\\log_2(\\frac8{2^x}-1)=x-2\\)",
+    "options": {
+      "A": "\\(1,5\\)",
+      "B": "\\(2\\)",
+      "C": "\\(3\\)",
+      "D": "\\(4;2\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_962",
+    "question": "Бо­ко­вая сто­ро­на рав­но­бед­рен­ной тра­пе­ции равна ее мень­ше­му ос­но­ва­нию, угол при ос­но­ва­нии равен 60°, боль­шее ос­но­ва­ние равно 12 см. Най­ди­те ра­ди­ус опи­сан­ной окруж­но­сти этой тра­пе­ции.",
+    "options": {
+      "A": "6 см",
+      "B": "3 см",
+      "C": "4 см",
+      "D": "5 см"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_153",
+    "question": "Вычислите интеграл.\n\\(\\int\\limits_0^{\\pi}sin\\frac{x}2dx\\)",
+    "options": {
+      "A": "\\(2\\)",
+      "B": "\\(4\\)",
+      "C": "\\(1\\)",
+      "D": "\\(0\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_427",
+    "question": "Выполните сложение.\n\\(-16\\frac23+(-8,75)+(-2\\frac5{12})\\)",
+    "options": {
+      "A": "\\(-27\\)",
+      "B": "\\(-26\\frac13\\)",
+      "C": "\\(-27\\frac23\\)",
+      "D": "\\(-27\\frac56\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_281",
+    "question": "Сторону квадрата увеличили на 20%. На сколько процентов увеличится периметр квадрата?",
+    "options": {
+      "A": "20%",
+      "B": "30%",
+      "C": "10%",
+      "D": "40%"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_678",
+    "question": "Если радиус окружности равен 6 см, то вычислите ее длину.",
+    "options": {
+      "A": "\\(36\\pi\\) см",
+      "B": "\\(6\\pi\\) см",
+      "C": "\\(18\\pi\\) см",
+      "D": "\\(12\\pi\\) см"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_931",
+    "question": "Мама-кенгуру прыгает за 1 секунду на 3 метра, а ее маленький сынишка прыгает на 1 метр за 0,5 секунды. Они одновременно стартовали от бассейна к эвкалипту по прямой. Сколько секунд мама будет ждать сына под деревом, если расстояние от бассейна до дерева составляет 240 метров.",
+    "options": {
+      "A": "16 секунд",
+      "B": "40 секунд",
+      "C": "24 секунды",
+      "D": "30 секунд"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_264",
+    "question": "Упростите дробь.\n\\(\\frac{x-4}{x-2\\sqrt{x}}\\)",
+    "options": {
+      "A": "\\(\\frac{\\sqrt{x}+1}{\\sqrt{x}}\\)",
+      "B": "\\(\\frac{\\sqrt{x}}{\\sqrt{x}+2}\\)",
+      "C": "\\(\\frac{\\sqrt{x}}{\\sqrt{x}-1}\\)",
+      "D": "\\(\\frac{\\sqrt{x}+2}{\\sqrt{x}}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_827",
+    "question": "Решите систему уравнений: \\(\\begin{cases} 3^x-2^{y^2}=77,\\\\(\\sqrt3)^x-(\\sqrt2)^{y^2}=7.\\end{cases}\\)",
+    "options": {
+      "A": "\\((\\sqrt2;4),(-\\sqrt2;4)\\)",
+      "B": "\\((-4;-\\sqrt2),(4;-\\sqrt2)\\)",
+      "C": "\\((4;-\\sqrt2),(4;\\sqrt2)\\)",
+      "D": "\\((-4;-\\sqrt2),(4;\\sqrt2)\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_683",
+    "question": "Сумма корней уравнения \\(7x^2+3x-4 = 0\\) равна",
+    "options": {
+      "A": "\\(7\\)",
+      "B": "\\(-\\frac37\\)",
+      "C": "\\(\\frac37\\)",
+      "D": "\\(\\frac17\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_628",
+    "question": "Решите уравнение: \\(2\\cdot4^x+6^x-6\\cdot9^x=0\\)",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "–1",
+      "D": "–2"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_722",
+    "question": "К окружности с центром в точке О проведены касательная AB и секущая АО. Найдите радиус окружности, если AB = 15, АО = 17.",
+    "options": {
+      "A": "12 см",
+      "B": "4 см",
+      "C": "8 см",
+      "D": "5 см"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_474",
+    "question": "Упростите выражение: \n\\(\\frac{cos2\\alpha\\cdot(sin^4\\alpha+2sin^2\\alpha\\cdot cos^2\\alpha+cos^4\\alpha)}{sin^2\\alpha-cos^2\\alpha}.\\)",
+    "options": {
+      "A": "\\(-1\\)",
+      "B": "\\(1\\)",
+      "C": "\\(2tg\\alpha\\)",
+      "D": "\\(-ctg\\alpha\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_703",
+    "question": "Выполните действие.\n\\((4 – 3xy) \\cdot(3xy + 4)\\)",
+    "options": {
+      "A": "\\(7x^2y^2\\)",
+      "B": "\\(16 \\;– 9xy\\)",
+      "C": "\\(16\\;– 9x^2y^2  \\)",
+      "D": "\\(16 \\;– (9xy)^2\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_091",
+    "question": "Найдите значение выражения.\n(4723 + 1062) : 89 =",
+    "options": {
+      "A": "64",
+      "B": "61",
+      "C": "65",
+      "D": "66"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_017",
+    "question": "Решите неравенство.\n\\(|x| <5\\)",
+    "options": {
+      "A": "\\((5;+\\infty)\\)",
+      "B": "\\((-\\infty;5)\\)",
+      "C": "\\((-\\infty;-5)\\cup(5;+\\infty)\\)",
+      "D": "\\((-5;5)\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_439",
+    "question": "Какую цифру можно поставить вместо звездочки, чтобы полученное число делилось на 10?\n(32697 – 3254*) : 10",
+    "options": {
+      "A": "2",
+      "B": "7",
+      "C": "5",
+      "D": "6"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_948",
+    "question": "Решите неравенство.\n\\((2-x)(x^2-9)<0\\)",
+    "options": {
+      "A": "\\([-3;2)\\cup[3;+\\infty)\\)",
+      "B": "\\((3;+\\infty)\\)",
+      "C": "\\((-3;+\\infty)\\)",
+      "D": "\\((-3;2)\\cup(3;+\\infty)\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_1043",
+    "question": "Упростите.\n\\(\\frac{(x^2y^3z^2)^4\\cdot (x^3y)^3}{(xy^2z^4)^2}\\)",
+    "options": {
+      "A": "\\(xy\\)",
+      "B": "\\(x^{14}y^{11}\\)",
+      "C": "\\(x^{15}y^{10}\\)",
+      "D": "\\(x^{15}y^{11}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_034",
+    "question": "Какая из функций является четной?",
+    "options": {
+      "A": "\\(y=\\frac1{1+x^4}+\\frac1{1+x^6}\\)",
+      "B": "\\(y=\\frac1{1+x^2}+\\frac1{x+x^5}\\)",
+      "C": "\\(y=\\frac1{1-x^6}+\\frac1{x+x^7}\\)",
+      "D": "\\(y=\\frac1{1+x^4}+\\frac1{1+x^5}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_251",
+    "question": "В классе 25 учеников, 40% из них – девочки. Сколько девочек в классе?",
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "16",
+      "D": "10"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_396",
+    "question": "Найдите первообразную для функции.\n\\(y = 3x^2+ sin x\\)",
+    "options": {
+      "A": "\\(x^3-cosx\\)",
+      "B": "\\(x^3+cosx\\)",
+      "C": "\\(3x^3+cosx\\)",
+      "D": "\\(x^3-sinx\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_847",
+    "question": "Вычислите значение выражения.\n\\(-sin990^\\circ\\)",
+    "options": {
+      "A": "\\(-1\\)",
+      "B": "\\(0\\)",
+      "C": "\\(-\\frac{\\sqrt3}2\\)",
+      "D": "\\(1\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_385",
+    "question": "Катер проплыл 18 км по течению реки и 20 км против течения, затратив на весь путь 2 ч. Найдите скорость течения реки, если скорость катера в стоячей воде равна 20 км/ч.",
+    "options": {
+      "A": "3,5 км/ч",
+      "B": "3 км/ч",
+      "C": "2 км/ч",
+      "D": "4 км/ч"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_328",
+    "question": "Найдите \\(x\\) из пропорции.\n\\(\\frac3{x-5}=\\frac{-6}{5}\\)",
+    "options": {
+      "A": "\\(0, 7\\)",
+      "B": "\\(1,05\\)",
+      "C": "\\(2\\)",
+      "D": "\\(2,5\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_676",
+    "question": "Решите уравнение.\n\\(4^{x-2}=(\\frac13)^{2-x}\\)",
+    "options": {
+      "A": "\\(\\frac12\\)",
+      "B": "\\(4\\)",
+      "C": "\\(1;-2\\)",
+      "D": "\\(2\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_229",
+    "question": "В кубе \\(ABCDA_1B_1C_1D_1\\) найдите вектор, равный вектору \\(\\overrightarrow{AB}+ \\overrightarrow{CC_1}\\)  ?",
+    "options": {
+      "A": "\\(\\overrightarrow{AB_1}\\)",
+      "B": "\\(\\overrightarrow{CD}\\)",
+      "C": "\\(\\overrightarrow{AD}\\)",
+      "D": "\\(\\overrightarrow{BC_1}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_050",
+    "question": "Найдите уравнение окружности радиуса \\(r\\) с центром в точке \\(A\\), если \\(A(0;5),\\;r=3\\)",
+    "options": {
+      "A": "\\(x^2+y^2=9\\)",
+      "B": "\\(x^2+(y-5)^2=9\\)",
+      "C": "\\(y^2+(x-5)^2=3\\)",
+      "D": "\\(x^2+(y-5)^2=3\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_016",
+    "question": "Вычислите, используя распределительное свойство умножения.\n114 · 25 =",
+    "options": {
+      "A": "2800",
+      "B": "2900",
+      "C": "2850",
+      "D": "2840"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_708",
+    "question": "Найдите радиус окружности, вписанной в правильный шестиугольник со стороной \\(\\sqrt3\\).",
+    "options": {
+      "A": "\\(2,5\\)",
+      "B": "\\(3\\)",
+      "C": "\\(4\\)",
+      "D": "\\(1,5\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_961",
+    "question": "Решите уравнение.\n\\(2x^2+3x+\\sqrt{2x^2+3x+9}=33\\)",
+    "options": {
+      "A": "\\(3;-4,5\\)",
+      "B": "\\(2;-1,5\\)",
+      "C": "\\(16;1\\)",
+      "D": "\\(3;-3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_160",
+    "question": "Выполните сложение дробей.\n\\(\\frac15+\\frac19+\\frac13\\)",
+    "options": {
+      "A": "\\(\\frac{29}{45}\\)",
+      "B": "\\(\\frac{3}{17}\\)",
+      "C": "\\(\\frac{19}{45}\\)",
+      "D": "\\(\\frac{8}{15}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_063",
+    "question": "Выполните действие.\n\\((-\\frac34-\\frac16):(-1\\frac38)\\)",
+    "options": {
+      "A": "\\(-\\frac23\\)",
+      "B": "\\(\\frac23\\)",
+      "C": "\\(\\frac{14}{33}\\)",
+      "D": "\\(-\\frac{11}{12}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_1012",
+    "question": "Чему равно наибольшее значение функции y = 2cosx на промежутке \\([0;\\frac{π}{2}]\\)?",
+    "options": {
+      "A": "0",
+      "B": "–1",
+      "C": "1",
+      "D": "2"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_1007",
+    "question": "В каком интервале находится решение неравенства \\(|x+1|\\le4\\)?",
+    "options": {
+      "A": "\\((-\\infty;-5]\\)",
+      "B": "\\([-5;3)\\)",
+      "C": "\\((-\\infty;-5]\\cup[3;+\\infty)\\)",
+      "D": "\\([-5;3]\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_113",
+    "question": "Решите систему уравнений: \n\\(\\begin{cases}\ny-x=2\\pi,\\\\cosx+cosy=1\\end{cases}\\)",
+    "options": {
+      "A": "\\((\\frac\\pi3+2\\pi n;\\frac{7\\pi}3+2\\pi n);\\:(-\\frac\\pi3+2\\pi n;\\frac{5\\pi}3+2\\pi n),\\:n \\in Z\\)",
+      "B": "\\((\\frac\\pi3+2\\pi n;\\frac{7\\pi}6+2\\pi n);\\:(-\\frac\\pi3+2\\pi n;\\frac{5\\pi}6+2\\pi n),\\:n \\in Z\\)",
+      "C": "\\((\\frac\\pi6+2\\pi n;\\frac{7\\pi}3+2\\pi n);\\:(-\\frac\\pi6+2\\pi n;\\frac{5\\pi}3+2\\pi n),\\:n \\in Z\\)",
+      "D": "\\((-\\frac\\pi3+2\\pi n;\\frac{7\\pi}3+2\\pi n);\\:(-\\frac\\pi3+2\\pi n;\\frac{5\\pi}3+2\\pi n),\\:n \\in Z\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_720",
+    "question": "Решите уравнение.\n\\(\\frac{9-3a}{9+3a}=0\\)",
+    "options": {
+      "A": "\\(-3\\)",
+      "B": "\\(9\\)",
+      "C": "\\(-9\\)",
+      "D": "\\(3\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_018",
+    "question": "Пароход проплыл 9 км против течения реки и 30 км по течению реки, затратив на весь путь 1,5 ч. Найдите собственную скорость парохода, если скорость течения реки 6 км/ч.",
+    "options": {
+      "A": "26 км/ч",
+      "B": "22 км/ч",
+      "C": "24 км/ч",
+      "D": "14 км/ч"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_029",
+    "question": "Какие из наборов углов могут быть углами четырехугольника?",
+    "options": {
+      "A": "\\(160º, 95º, 45º, 60º \\)",
+      "B": "\\(55º, 75º, 100º, 80º   \\)",
+      "C": "\\(140º, 75º, 80º, 55º\\)",
+      "D": "\\(65º, 85º, 90º, 110º   \\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_185",
+    "question": "Решите уравнение.\n\\(x^{\\log_3x-4}=\\frac1{27}\\)",
+    "options": {
+      "A": "\\(6;3\\)",
+      "B": "\\(9\\)",
+      "C": "\\(-3\\)",
+      "D": "\\(3;27\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_534",
+    "question": "Найдите площадь фигуры, ограниченной линиями \\(y = e^{ – x};\\ y = 0;\\ x = 0;\\ x = ln 3.\\)",
+    "options": {
+      "A": "\\(\\frac45\\)",
+      "B": "\\(\\frac13\\)",
+      "C": "\\(1\\)",
+      "D": "\\(\\frac23\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_714",
+    "question": "Выберите пару чисел, удовлетворяющих системе уравнений:\n\\(\\begin{cases}4x+2y=4,\\\\x+3y=-4.\\end{cases}\\)",
+    "options": {
+      "A": "(2; –2)",
+      "B": "(1; 1)",
+      "C": "(3; –5)",
+      "D": "(0; 0)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_482",
+    "question": "Кинопоказы проводятся круглосуточно в двух залах кинотеатра. Продолжительность фильма в первом зале составляет 80 минут, а продолжительность фильма во втором зале – 120 минут. Если фильмы в обоих залах начнутся одновременно, через сколько минут оба фильма повторно начнутся в одно и то же время?",
+    "options": {
+      "A": "200 минут",
+      "B": "240 минут",
+      "C": "480 минут",
+      "D": "120 минут"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_861",
+    "question": "Упростите выражение.\n\\(xy\\cdot(–7xy^2)\\cdot4x^2y\\)",
+    "options": {
+      "A": "\\(–28x^4y^4\\)",
+      "B": "\\(28x^4y^4\\)",
+      "C": "\\(–28x^3y^3\\)",
+      "D": "\\(28x^4y^3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_491",
+    "question": "Освободитесь от иррациональности в знаменателе дроби.\n\\(\\frac{12}{\\sqrt3+\\sqrt6}\\)",
+    "options": {
+      "A": "\\(\\sqrt{10}-\\sqrt2\\)",
+      "B": "\\(4(\\sqrt3-\\sqrt6)\\)",
+      "C": "\\(\\frac{\\sqrt3-\\sqrt6}3\\)",
+      "D": "\\(-4(\\sqrt3-\\sqrt6)\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_395",
+    "question": "Вычислите.\n\\(\\int ln(x+2)dx\\)",
+    "options": {
+      "A": "\\(xln(x+2)-x+C\\)",
+      "B": "\\(xln(x+2)-x+2ln|x+2|+C\\)",
+      "C": "\\(xln(x+2)+x+ln|x+2|+C\\)",
+      "D": "\\(xln(x+2)+ln|x+2|+C\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_645",
+    "question": "Упростите выражение.\n\\(ctg(90^\\circ-\\alpha)[cos(360^\\circ+\\alpha)-sin\\alpha]+\\frac{sin\\alpha+tg\\alpha}{\\frac1{sin\\alpha}+ctg\\alpha}\\)",
+    "options": {
+      "A": "\\(-sin\\alpha\\)",
+      "B": "\\(sin\\alpha\\)",
+      "C": "\\(tg\\alpha\\)",
+      "D": "\\(cos\\alpha\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_138",
+    "question": "Найдите сумму первых десяти членов арифметической прогрессии \\(\\{a_n\\}\\), если \\(a_4 = 10, a_{10} = 19\\).",
+    "options": {
+      "A": "\\(115,5\\)",
+      "B": "\\(122,5\\)",
+      "C": "\\(124\\)",
+      "D": "\\(120\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_904",
+    "question": "Выполните действия.\n\\(\\frac38\\cdot\\frac45:\\frac9{10}\\)",
+    "options": {
+      "A": "\\(1\\frac12\\)",
+      "B": "\\(\\frac13\\)",
+      "C": "\\(1\\frac13\\)",
+      "D": "\\(\\frac23\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_490",
+    "question": "Вычислите: \\(|3-|\\sqrt3-4||\\)",
+    "options": {
+      "A": "\\(\\sqrt3-1\\)",
+      "B": "\\(1-\\sqrt3\\)",
+      "C": "\\(\\sqrt3+1\\)",
+      "D": "\\(\\sqrt3-7\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_295",
+    "question": "Вычислите интеграл.\n\\({\\int\\limits_{1}^{3}\\left({ \\frac{3}{x}-{{3}^{x}}}\\right){d}{x}}\\)",
+    "options": {
+      "A": "\\( ln5-2 \\frac{1}{ln3}\\)",
+      "B": "\\(3 ln3-24 \\frac{1}{ln3}\\)",
+      "C": "\\( ln3-8 \\frac{1}{ln3}\\)",
+      "D": "\\( ln3-3 \\frac{1}{ln3}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_707",
+    "question": "Найдите промежутки а) возрастания и б) убывания функции.\n\\(y=\\frac{x^3}3-\\frac{x^2}2-2x+3\\)",
+    "options": {
+      "A": "\\(а) \\ x\\in(-\\infty;-1]\\cup [2;+\\infty) \\\\б)\\ x\\in [-1;2]\\)",
+      "B": "\\(а) \\ x\\in(-\\infty;1]\\cup [3;+\\infty) \\\\б)\\ x\\in [1;3]\\)",
+      "C": "\\(а) \\ x\\in(-\\infty;0] \\\\б)\\ x\\in [2;+\\infty)\\)",
+      "D": "\\(а) \\ x\\in(-\\infty;-1] \\\\б)\\ x\\in [1;+\\infty)\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_033",
+    "question": "При издании книги потребовалось 2 775 цифр, для того чтобы пронумеровать ее страницы. Сколько стра­ниц в книге?",
+    "options": {
+      "A": "940",
+      "B": "953",
+      "C": "986",
+      "D": "961"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_027",
+    "question": "Вычислите интеграл.\n\\(\\int\\limits_1^e\\frac{2}{x}dx\\)",
+    "options": {
+      "A": "\\(1\\)",
+      "B": "\\(0\\)",
+      "C": "\\(3\\)",
+      "D": "\\(2\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_587",
+    "question": "Вынесите общий множитель за скобки.\n\\(1,5a^2-3ab+6ac\\)",
+    "options": {
+      "A": "\\(1,5a(b+c)\\)",
+      "B": "\\(1,5a(-2b+4c)\\)",
+      "C": "\\(1,5a(b-c)\\)",
+      "D": "\\(1,5a(a-2b+4c)\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_1030",
+    "question": "Разложите на множители.\n\\(x^3-7x-6\\)",
+    "options": {
+      "A": "\\((x+2)(x^3-3)\\)",
+      "B": "\\((x+1)(x^2-x-6)\\)",
+      "C": "\\((x+1)(x^2+x-6)\\)",
+      "D": "\\((x^2+1)(x-6)\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_637",
+    "question": "Разложите на множители.\n\\(8(x - 1) + (x - 1)^2\\)",
+    "options": {
+      "A": "\\(8(x - 1)\\cdot x\\)",
+      "B": "\\(8(x - 1)(x + 2)\\)",
+      "C": "\\((x - 1)(x + 7)\\)",
+      "D": "\\((x - 1)(x + 9)\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_213",
+    "question": "Найдите корни квадратного трехчлена.\n\\(3x^2–2x–5\\)",
+    "options": {
+      "A": "–1; 1,6",
+      "B": "1; 1\\(\\frac23\\)",
+      "C": "1; –1\\(\\frac23\\)",
+      "D": "–1; 1\\(\\frac23\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_688",
+    "question": "Упростите выражение.\n\\(\\frac{m^2+n^2-k^2+2mn}{m^2-n^2+k^2+2mk}\\)",
+    "options": {
+      "A": "\\(\\frac{m+n-k}{m-n+k}\\)",
+      "B": "\\(\\frac{m-k}{n+k}\\)",
+      "C": "\\(\\frac{m+n}{m-n+k}\\)",
+      "D": "\\(\\frac{n-k}{m-n+k}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_487",
+    "question": "Платье стоит 10500 тенге. Изначально цена платья была снижена на 16%. Позже подешевело еще на 5%. Какова новая цена платья?",
+    "options": {
+      "A": "7452 тенге",
+      "B": "8820 тенге",
+      "C": "8379 тенге",
+      "D": "4171 тенге"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_247",
+    "question": "Решите неравенство.\n\\(3x^2+7x-6>0\\)",
+    "options": {
+      "A": "\\((-∞; -3]\\cup[\\frac23; +∞)\\)",
+      "B": "\\((-3; \\frac23)\\)",
+      "C": "\\((-∞; -3)\\cup(\\frac23; +∞)\\)",
+      "D": "\\([-3; \\frac23]\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_725",
+    "question": "Чему равен наименьший общий знаменатель дробей \\(\\frac7{20}\\) и \\(\\frac{5}{12}\\)?",
+    "options": {
+      "A": "60",
+      "B": "48",
+      "C": "30",
+      "D": "56"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_144",
+    "question": "В шестиугольной призматический стакан плотно, друг на друга вложили 3 одинкаовых шара. Определите высоту призмы, если площадь поверхности одного шара равна \\(100\\pi\\;см^2.\\)",
+    "options": {
+      "A": "15 см",
+      "B": "25 см",
+      "C": "40 см",
+      "D": "30 см"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_375",
+    "question": "Упростите.\n\\(\\frac{x^2-4x-12}{x^2+xy-6y-6x}\\)",
+    "options": {
+      "A": "\\(\\frac{x-3}{x-y}\\)",
+      "B": "\\(\\frac{2+x}{x+y}\\)",
+      "C": "\\(\\frac{x+3}{x+y}\\)",
+      "D": "\\(\\frac{x+3}{x-y}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_508",
+    "question": "Найдите НОД (a; b), если а = 2 · 2 · 3 · 5 и b = 2 · 3 · 9 · 5.",
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "30",
+      "D": "15"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_939",
+    "question": "Упростите выражение.\n\\((x-n)+(m-5)-(m-n)\\)",
+    "options": {
+      "A": "\\(x+n\\)",
+      "B": "\\(5x\\)",
+      "C": "\\(x+5\\)",
+      "D": "\\(x-5\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_369",
+    "question": "Упростите выражение.\n\\(125m^4p^5:(–0,25m^3p^2):25mp\\)",
+    "options": {
+      "A": "\\(-20p^2\\)",
+      "B": "\\(20m^6p^6\\)",
+      "C": "\\(20p^2\\)",
+      "D": "\\(20mp^3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_806",
+    "question": "Провели несколько измерений случайной величины: 6; 18; 17; 14; 4; 22.\nНайдите медиану этого набора чисел.",
+    "options": {
+      "A": "17",
+      "B": "15,5",
+      "C": "16",
+      "D": "15"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_632",
+    "question": "Решите уравнение.\n\\(y^2-9y+18=0\\)",
+    "options": {
+      "A": "\\(3;6\\)",
+      "B": "\\(6;5\\)",
+      "C": "\\(6;4\\)",
+      "D": "\\(3;7\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_079",
+    "question": "Решите неравенство.\n\\(2x^2+5x-12<0\\)",
+    "options": {
+      "A": "\\((-4; 1,5]\\)",
+      "B": "\\((-∞; -4]\\cup[1,5; +∞)\\)",
+      "C": "\\((-4; 1,5)\\)",
+      "D": "\\([-4; 1,5]\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_076",
+    "question": "Найдите производную функции.\n\\(y = \\ln tg x\\)",
+    "options": {
+      "A": "\\(tgx\\)",
+      "B": "\\({\\frac{2}{{sin 2x}}}\\)",
+      "C": "\\({\\frac{1}{{sin x}}}\\)",
+      "D": "\\({\\frac{cosx}{{sin 2x}}}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_287",
+    "question": "Сократите дробь.\n\\(\\frac{5x^2+x-4}{x^2+x}\\)",
+    "options": {
+      "A": "\\(\\frac{5x-4}{x+1}\\)",
+      "B": "\\(\\frac{5x-4}x\\)",
+      "C": "\\(\\frac{x-5}x\\)",
+      "D": "\\(\\frac{5x-1}x\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_053",
+    "question": "Вычислите.\n\\(5\\sqrt[\\large 3\\normalsize]{6\\sqrt{32}}-3\\sqrt[\\large 3\\normalsize]{9\\sqrt{162}}-11\\sqrt[\\large 6\\normalsize]{18}+2\\sqrt[\\large 3\\normalsize]{75\\sqrt{50}}\\)",
+    "options": {
+      "A": "\\(5\\)",
+      "B": "\\(0\\)",
+      "C": "\\(3\\)",
+      "D": "\\(2\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_400",
+    "question": "Вычислите: \\(\\int\\limits_0^2(x+1)(x-3)dx\\)",
+    "options": {
+      "A": "\\(-\\frac{22}3\\)",
+      "B": "\\(-\\frac{25}3\\)",
+      "C": "\\(-\\frac{26}3\\)",
+      "D": "\\(-\\frac{20}3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in rus)"
+  },
+  {
+    "id": "ru_976",
+    "question": "Решите систему неравенств:\n\\(\\begin{cases}(x+1)(x^2-x+1)-x(x^2+4)>9,\\\\(x-3)(x+1)-(x-4)(x+4)<3\\end{cases}\\)",
+    "options": {
+      "A": "\\((-2;5)\\)",
+      "B": "\\([2;5)\\)",
+      "C": "\\((-\\infty;-2]\\)",
+      "D": "\\(ø\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in rus)"
+  }
+]

@@ -1,0 +1,5 @@
+requests
+datasets
+soundfile
+jiwer
+pandas

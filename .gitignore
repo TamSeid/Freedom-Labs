@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+asr/asr_testset*/
+math/*/results_*.json
+docs/*/results_*.json

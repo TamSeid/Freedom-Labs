@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "kk_940",
+    "question": "7,6 · 2 – 2 · 6,7 санына қарама-қарсы санды табыңыз.",
+    "options": {
+      "A": "– 8,1",
+      "B": "– 1,8",
+      "C": "1,8",
+      "D": "8,1"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_395",
+    "question": "\\(\\sqrt{-ab^2}\\)\nөрнегінің мағынасы болу үшін қандай шарт жеткілікті?",
+    "options": {
+      "A": "\\(a<0,\\ b>0\\)",
+      "B": "\\(a\\geq0,\\ b\\leq0\\)",
+      "C": "\\(a>0\\)",
+      "D": "\\(a\\leq0\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_264",
+    "question": "Теңдеуді шешіңіз.\n \\(log_{x-6}(x – 4) = 2.\\)",
+    "options": {
+      "A": "5; 8",
+      "B": "8",
+      "C": "5",
+      "D": "4"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_423",
+    "question": "Көпмүше түрінде жазыңыз.\n \\(10\\cdot(m+5)+2\\cdot(-2m+3n)\\)",
+    "options": {
+      "A": "\\(6m-6n-50\\)",
+      "B": "\\(12m+50\\)",
+      "C": "\\(50\\)",
+      "D": "\\(6m+6n+50\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_729",
+    "question": "Өрнектің мәнін табыңыз.\n\\((4-\\sqrt{3})^2-(2\\sqrt{5}-1)(2\\sqrt{5}+1) \\)",
+    "options": {
+      "A": "\\(-8\\sqrt{3}\\)",
+      "B": "\\(-6\\sqrt{3}\\)",
+      "C": "\\(2\\sqrt{3}\\)",
+      "D": "\\(8\\sqrt{3}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_1007",
+    "question": "\\(f(x)=\\frac{6}{x}\\) функциясы үшін \\(f(1,5)\\) мәнін табыңыз.",
+    "options": {
+      "A": "\\(2\\)",
+      "B": "\\(–2\\)",
+      "C": "\\(4\\)",
+      "D": "\\(6\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_852",
+    "question": "Ш(х) – баланың шешесі, Ә(х) – баланың әкесі, Ә(Ш(х)) функционалдық тәуелділікпен жазылса, бала үшін қандай туыстық атпен аталады?",
+    "options": {
+      "A": "әке - шешесі",
+      "B": "нағашы атасы",
+      "C": "әжесі",
+      "D": "атасы"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_504",
+    "question": "Сал өзен жағасындағы екі айлақтың арасын 20 сағат жүзеді. Қайық көлде осындай ара қашықтықты 5 сағат жүзеді. Егер қайық өзенде ағыспен жүзсе, екі айлықтың арасын жүзіп өтуге жұмсайтын уақытын табыңыз.",
+    "options": {
+      "A": "5,2 сағ",
+      "B": "4,8 сағ",
+      "C": "4 сағ",
+      "D": "4,6 сағ"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_589",
+    "question": "Қыры \\(\\sqrt2\\) см болатын дұрыс тетраэдрдің көлемін табыңыз",
+    "options": {
+      "A": "\\(\\frac{\\sqrt3}{2}\\) см³",
+      "B": "\\(\\frac16\\) см³",
+      "C": "\\(\\frac23\\) см³",
+      "D": "\\(\\frac13\\) см³"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_905",
+    "question": "Масштабы 1: 60 000 000 картада Алматы мен Елорда арасын қосатын кесінді ұзындығы 17 мм. Қалалардың жер бетіндегі арақашықтығы неше киллометр?",
+    "options": {
+      "A": "102 км",
+      "B": "10 200 км",
+      "C": "2010 км",
+      "D": "1020 км"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_885",
+    "question": "Өрнекті ықшамдаңыз:  \\(3\\frac67x+\\frac79x+4\\frac4{63}x\\)",
+    "options": {
+      "A": "\\(7\\frac{44}{63}x\\)",
+      "B": "\\(\\frac47x\\)",
+      "C": "\\(7\\frac17x\\)",
+      "D": "\\(8\\frac{44}{63}x\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_188",
+    "question": "Ені 5см, ұзындығы 1дм 7см қорапшаларды орналастыру үшін табаны квадрат пішінді жәшіктер дайындалды. Жәшіктің табанының қабырғасы ең кем дегенде неше см болуы керек?",
+    "options": {
+      "A": "5 дм",
+      "B": "8 дм 5 cм",
+      "C": "17 см",
+      "D": "17 дм"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_138",
+    "question": "Функцияның анықталу облысын табыңыз.\n \\(y=\\frac{\\sqrt{\\cos2x}}{1+\\sin x}\\)",
+    "options": {
+      "A": "\\(\\pi+2\\pi k< x<\\frac{5\\pi}{2}+2\\pi k,\\ k\\in Z\\)",
+      "B": "\\(-\\frac{\\pi}{2}+2\\pi k,\\ k\\in Z\\)",
+      "C": "\\(-\\frac{\\pi}{4}+\\pi k\\leq x\\leq\\frac{\\pi}{4}+\\pi k,\\ k\\in Z\\)",
+      "D": "\\(2\\pi k,\\ k\\in Z\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_427",
+    "question": "Ықшамдаңыз: \\(\\frac{sin46º-sin44º}{cos44º-cos46º}\\)",
+    "options": {
+      "A": "\\(\\frac{\\sqrt2}2\\)",
+      "B": "\\(-1\\)",
+      "C": "\\(\\frac12\\)",
+      "D": "\\(1\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_325",
+    "question": "Бөлшекті қысқартыңыз: \\(\\frac{2sin50^\\circ}{cos40^\\circ}\\)",
+    "options": {
+      "A": "10",
+      "B": "0",
+      "C": "2",
+      "D": "1"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_796",
+    "question": "\\(\\int e^{2x}x^2dx\\) интегралды табыңыз.",
+    "options": {
+      "A": "\\({1\\over4}e^{2x}x^2-{1\\over4}e^{2x}x+{e^{2x}\\over4}+C, \\ \\ C=const\\)",
+      "B": "\\({1\\over2}e^{2x}x^2+{1\\over2}e^{2x}x-{e^{2x}\\over4}+C, \\ \\ C=const\\)",
+      "C": "\\({1\\over2}e^{2x}x^2-{1\\over2}e^{2x}x+{e^{2x}\\over4}+C, \\ \\ C=const\\)",
+      "D": "\\(e^{2x}x^2-e^{2x}x+{e^{2x}\\over4}+C, \\ \\ C=const\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_751",
+    "question": "Теңсіздікті шешіңіз.\n \\(\\frac{x^2-25}{x+10}\\geq0\\)",
+    "options": {
+      "A": "\\((-10;-5]\\cup[5;\\infty)\\)",
+      "B": "\\((-10;25]\\)",
+      "C": "\\([-5;5]\\)",
+      "D": "\\((-\\infty;-5] \\cup[5;\\infty)\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_049",
+    "question": "Сызықтық теңсіздікті шешіңдер.\n \\({2x+1\\over5}>{x-4\\over3}\\)",
+    "options": {
+      "A": "x < 23",
+      "B": "x > 23",
+      "C": "x < – 23",
+      "D": "x >  – 23"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_937",
+    "question": "Арифметикалық прогрессияның \\(a_5+a_6=18\\)  болса,\n\\(a_2+a_9\\) -ды  табыңыз.",
+    "options": {
+      "A": "36",
+      "B": "12",
+      "C": "18",
+      "D": "9"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_731",
+    "question": "Мүшелеп көбейтіңіз.\n\\({2\\over5}<{3\\over7}\\) және \\({1\\over5}>{1\\over7}\\)",
+    "options": {
+      "A": "\\({2\\over25}<{3\\over49}\\)",
+      "B": "\\(2<3\\)",
+      "C": "\\({2\\over55}<{3\\over40}\\)",
+      "D": "\\({2\\over35}<{3\\over35}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_934",
+    "question": "Массасы 0,9 кг жіптен ені 1,5 м, ұзындығы 3 м мата тоқылады. Массасы 6,3 кг жіптен тоқылған ені 1,2 м болатын матаның ұзындығын табыңыз.",
+    "options": {
+      "A": "26,25 м",
+      "B": "30,4 м",
+      "C": "24,5 м",
+      "D": "21,8 м"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_053",
+    "question": "Егер \\(a_1=6,d=7,n=12\\) болса, арифметикалық прогрессияның n-ші мүшесін табыңыз.",
+    "options": {
+      "A": "83",
+      "B": "64",
+      "C": "90",
+      "D": "104"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_020",
+    "question": "\\(y=\\frac{x-3}{x+2}\\) функциясына кері функцияны табыңыз, мұндағы \\(x≠1,x≠2\\).",
+    "options": {
+      "A": "\\(y=\\frac{2x}{1-x}\\)",
+      "B": "\\(y=\\frac{5x+3}{1-x}\\)",
+      "C": "\\(y=\\frac{2x+3}{1-x}\\)",
+      "D": "\\(y=\\frac{2x-3}{1-x}\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_311",
+    "question": "Өрнектің мәнін табыңыз: \\(\\frac{1}{2}arctg0 - \\frac{1}{2}arccos\\frac{1}{2}\\)",
+    "options": {
+      "A": "\\(-\\frac{\\pi}{6}\\)",
+      "B": "\\(-\\frac{\\pi}{4}\\)",
+      "C": "\\(-\\frac{\\pi}{3}\\)",
+      "D": "\\(\\frac{\\pi}{6}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_329",
+    "question": "Диаметрі 6 cм шеңбердің ауданы қанша?",
+    "options": {
+      "A": "18\\(\\pi\\)",
+      "B": "12\\(\\pi\\)",
+      "C": "9\\(\\pi\\)",
+      "D": "36\\(\\pi\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_380",
+    "question": "Теңдеудің түбірін табыңыз.\n \\({3\\over4}(x+8)=2x+1\\)",
+    "options": {
+      "A": "х = 5",
+      "B": "х = 3",
+      "C": "х = 4",
+      "D": "х = 1"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_116",
+    "question": "Бірінші шеңбердің радиусы екінші шеңбердің радиусынан 2 есе ұзын болса, екіншісінің диаметрі бірінші шеңбердің диаметріне қарағанда қандай болады?",
+    "options": {
+      "A": "4 есе қысқа",
+      "B": "2 есе ұзын",
+      "C": "2 есе қысқа",
+      "D": "4 есе ұзын"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_457",
+    "question": "Өрнекті ықшамдаңыз.\n \\((2x+1)(x+4)\\)",
+    "options": {
+      "A": "\\(2x^2+4\\)",
+      "B": "\\(11x+4\\)",
+      "C": "\\(15x^2\\)",
+      "D": "\\(2x^2+9x+4\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_588",
+    "question": "Бөлшекті қысқартыңыз.\n \\(\\frac{\\sqrt{15x} - \\sqrt{5}}{3x - 1}\\)",
+    "options": {
+      "A": "\\(\\frac{\\sqrt{5}}{\\sqrt{3x}+1}\\)",
+      "B": "\\(\\sqrt{5x}-\\sqrt{5}\\)",
+      "C": "\\(\\frac{\\sqrt{5}}{\\sqrt{3x}-1}\\)",
+      "D": "\\(\\sqrt{3}+\\sqrt{5}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_018",
+    "question": "Теңдеулер жүйесінің шешімі болатын сандар жұбын көрсетіңіз.\n\\(\\begin{cases}4x+2y=4 \\\\x+3y=-4\\end{cases}\\)",
+    "options": {
+      "A": "(3; –5)",
+      "B": "(1; 1)",
+      "C": "(2; –2)",
+      "D": "(0; 0)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_364",
+    "question": "6-ның \\(\\frac{2}{3}\\) бөлігін табыңыз.",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "3"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_1006",
+    "question": "Мерекеге әрқайсысы 7 теңгеден тұратын 20 қызыл шар және 30 көк шар сатып алынды. Барлық шарға қанша ақша төленді?",
+    "options": {
+      "A": "250",
+      "B": "300",
+      "C": "450",
+      "D": "350"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_691",
+    "question": "Есептеңіз.\n  \\((29-6{{5}\\over{8}})-(4-{{5}\\over{7}})\\)",
+    "options": {
+      "A": "\\(19{{5}\\over{56}}\\)",
+      "B": "\\(3{{2}\\over{7}}\\)",
+      "C": "\\(19\\)",
+      "D": "\\(22{{3}\\over{8}}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_564",
+    "question": "\\(y=\\frac{1}{(x-1)(x-4)}\\) функциясының а) кризистік нүктелерін б)экстремум нүктелерін в) экстремумдарын табыңыз.",
+    "options": {
+      "A": "\\(а)x_{кр}=2,5\\ \\ \\ б)x_{max}=2,5\\ \\ \\ в)y_{max}(2,5)=-\\frac{4}{9}\\)",
+      "B": "\\(а)x_{кр}=-2\\ \\ \\ б)x_{max}=-2\\ \\ \\ в)y_{max}(-2)=\\frac{1}{18}\\)",
+      "C": "\\(а)x_{кр}=2\\ \\ \\ б)x_{min}=2\\ \\ \\ в)y_{min}(2)=0\\)",
+      "D": "\\(а)x_{кр}=2\\ \\ \\ б)x_{min}=2\\ \\ \\ в)y_{min}(2)=-\\frac{1}{2}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_028",
+    "question": "\\(\\begin{cases}\r\nx^2 – 5 = y^2\\\\\r\nx – y = 1\r\n\\end {cases}\\) теңдеулер жүйесін шешіңіз.",
+    "options": {
+      "A": "(1; 0,5)",
+      "B": "(3; 2)",
+      "C": "(1; 2)",
+      "D": "(4; 3)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_085",
+    "question": "Велосипедші 51 км қашықтықты 4 сағатта, ал мотоциклші 186 км қашықтықты 5 сағатта жүрді. Мотоциклшінің жылдамдығы қанша артық?",
+    "options": {
+      "A": "23\\(\\frac{9}{20}\\)",
+      "B": "20\\(\\frac{9}{20}\\)",
+      "C": "24\\(\\frac{9}{20}\\)",
+      "D": "25\\(\\frac{1}{20}\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_033",
+    "question": "Теңдеуді шешіңіз.\n \\(4x^2 – (2x – 1)^2 = 15\\)",
+    "options": {
+      "A": "\\(x = 4\\)",
+      "B": "\\(x = 5\\)",
+      "C": "\\(x = 3\\)",
+      "D": "\\(x = 2\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_962",
+    "question": "Сыныпта 10 қыз бар. Бұл сыныптағы барлық оқушының \\(\\frac{1}{3}\\) -і. Сыныпта барлығы неше оқушы бар?",
+    "options": {
+      "A": "30",
+      "B": "20",
+      "C": "24",
+      "D": "40"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_202",
+    "question": "Азайтуды орындаңыз.\n \\(\\frac{3a+1}{a+b}-\\frac{2a+3}{a+b}\\)",
+    "options": {
+      "A": "\\(\\frac{a-2}{a+b}\\)",
+      "B": "\\(\\frac{a+4}{a+b}\\)",
+      "C": "\\(\\frac{2a}{a+b}\\)",
+      "D": "\\(\\frac{a}{a+b}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_211",
+    "question": "Теңдеуді шешіңіз: \\(x-\\sqrt{x}-6=0\\)",
+    "options": {
+      "A": "19",
+      "B": "9",
+      "C": "– 9",
+      "D": "16"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_064",
+    "question": "Теңдеуді шешіңіз: \\(5^{x+2}-5\\cdot5^{x-1}-120=0\\)",
+    "options": {
+      "A": "–1",
+      "B": "0",
+      "C": "1",
+      "D": "–2"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_463",
+    "question": "4; 9; ...арифметикалық прогрессияның 29-ға тең мүшесінің реттік номерін анықтаңыз.",
+    "options": {
+      "A": "6",
+      "B": "8",
+      "C": "4",
+      "D": "7"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_213",
+    "question": "Ортақ көбейткішті жақша сыртына шығaрыңыз.\n\\((3x+6)^3\\)",
+    "options": {
+      "A": "\\(27(x+2)^2\\)",
+      "B": "\\(3(x+2)^3\\)",
+      "C": "\\(27(x+2)^3\\)",
+      "D": "\\(3(x+2)^2\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_361",
+    "question": "Теңсіздіктер жүйесін шешіңіз: \\(\\begin{cases} \\sqrt[2018]{x+3}&≤0,\\\\x+3&≥0\\end{cases}\\)",
+    "options": {
+      "A": "Шешімі жоқ",
+      "B": "\\([-3;+\\infty)\\)",
+      "C": "\\(x=-3\\)",
+      "D": "\\([-3;0]\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_892",
+    "question": "\\(x \\neq0\\) болса, \\(n\\)-нің қандай бүтін мәндерінде теңдік тура болады: \\((x^{-3})^n\\cdot x^3=x^6\\)?",
+    "options": {
+      "A": "\\(n= 0\\)",
+      "B": "\\(n= -1\\)",
+      "C": "\\(n= 1\\)",
+      "D": "\\(n= 2\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_537",
+    "question": "a-ның қандай мәнінде y = x\\(^2\\), y = 0, x = a сызықтарымен шектелген фигураның ауданы 9-ға тең?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "3",
+      "D": "2"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_819",
+    "question": "а – b айырмасы бойынша а мен b саны салыстырыңыз, егер b – а = 1 болса, онда:",
+    "options": {
+      "A": "\\(a\\geq b\\)",
+      "B": "\\(a\\leq b\\)",
+      "C": "a < b",
+      "D": "\\(a=b\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_330",
+    "question": "Тізбектес бес бүтін сандардың алғашқы үшеуінің қосындысы соңғы екеуінің қосындысынан 1-ге артық. Осы бес санды табыңыз.",
+    "options": {
+      "A": "{5; 6; 7; 8; 9}",
+      "B": "{–8; –7; –6; –5; –4}, {4; 5; 6; 7; 8}",
+      "C": "{–9; –8; –7; –6; –5}, {5; 6; 7; 8; 9}",
+      "D": "{–9; –8; –7; –6; –5}"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_251",
+    "question": "\\(y = (x-3)^2+1\\)  квадраттық функцияның графигін көрсетіңіз.",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "1 - сызба",
+      "D": "2"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_210",
+    "question": "\\(\\begin{cases} x^2+6xy+9y^2=49\\\\log_2x+log_2\\frac1y=2\\end{cases}\\) теңдеулер жүйесін шешіңіз",
+    "options": {
+      "A": "(3; 2)",
+      "B": "(–4; 1)",
+      "C": "(4; 1)",
+      "D": "(2; 1)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_817",
+    "question": "Сынамасы 900 болатын 320 грамм және сынамасы 540 болатын 160 алтындардың қоспасын ерітіп қосқанда алынатын қоспаның сынамасын табыңыз.",
+    "options": {
+      "A": "680",
+      "B": "725",
+      "C": "775",
+      "D": "780"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_241",
+    "question": "Теңсіздіктер жүйесін шешіңіз.\n\\(\\begin{cases}\\frac{3}{x-1}+\\frac{2}{2-x}<0\\\\\\sqrt{\\frac{x+3}{2x-1}}<2\\end{cases}\\)",
+    "options": {
+      "A": "\\(x\\in(-\\infty;-3)\\)",
+      "B": "\\(x\\in(2;3]\\)",
+      "C": "\\(x\\in(-\\infty;-3]\\cup(2;4)\\)",
+      "D": "\\(x\\in(2;4)\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_149",
+    "question": "\\(\\frac{tg(\\alpha+\\pi)-\\sin(\\pi+\\alpha)}{ctg(\\pi+\\alpha)+\\frac{1}{\\cos(\\frac{\\pi}{2}-\\alpha)}}-ctg(\\alpha+\\frac{\\pi}{2})(\\sin(\\frac{\\pi}{2}-\\alpha)+\\\\\\cos(\\frac{\\pi}{2}+\\alpha))=?\\)",
+    "options": {
+      "A": "ctgα",
+      "B": "– sinα",
+      "C": "sinα",
+      "D": "cosα"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_272",
+    "question": "Катеттері 4 және 12-ге тең тікбұрышты үшбұрышқа іштей тік бұрышы ортақ квадрат сызылған. Осы квадраттың қабырғасын табыңыз.",
+    "options": {
+      "A": "3",
+      "B": "2",
+      "C": "5",
+      "D": "6"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_476",
+    "question": "Кубтың барлық қырларының қосындысы \\(60\\sqrt2\\). Кубтың диагоналін табыңыз.",
+    "options": {
+      "A": "\\(5\\sqrt6\\)",
+      "B": "\\(6\\sqrt6\\)",
+      "C": "\\(5\\sqrt2\\)",
+      "D": "\\(6\\sqrt3\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_572",
+    "question": "Мына сызықтармен шектелген фигураның ауданын табыңыз.\n \\(y=0,\\ y=\\frac{1}{x+1},\\ x=0,\\ x=3.\\)",
+    "options": {
+      "A": "\\(ln5\\)",
+      "B": "\\(2ln5\\)",
+      "C": "\\(ln4\\)",
+      "D": "\\(2ln4\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_200",
+    "question": "Көпмүше түріне келтіріңіз.\n\\((c – d)^3\\)",
+    "options": {
+      "A": "\\(c^3 – d^3\\)",
+      "B": "\\(c^3 – 3cd + d^3\\)",
+      "C": "\\(c^3 – 3c^2d + 3cd^2 – d^3\\)",
+      "D": "\\(c^3 – 2cd + d^3\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_229",
+    "question": "312 cанын 9-ға бөлгенде қанша қалдық қалады?",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "5",
+      "D": "7"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_522",
+    "question": "Арифметикалық прогрессияда \\(S_2=4\\) және \\(S_4=16\\). \\(S_{14}\\)-ті табыңыз.",
+    "options": {
+      "A": "175",
+      "B": "114",
+      "C": "196",
+      "D": "219"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_195",
+    "question": "Егер үшбұрыш периметрі \\(7{1\\over5}\\leq p\\leq7,5\\) болса, оның бір қабырғасын бағалаңыз.",
+    "options": {
+      "A": "\\(2,4< a<2,5\\)",
+      "B": "\\(2,4\\leq a\\leq2,5\\)",
+      "C": "\\(2\\leq a\\leq3\\)",
+      "D": "\\(2\\leq a\\leq2,5\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_184",
+    "question": "Есептеңіз.\n \\((7\\cdot10)^2\\)",
+    "options": {
+      "A": "\\(4900\\)",
+      "B": "\\(49000\\)",
+      "C": "\\(490\\)",
+      "D": "\\(49\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_342",
+    "question": "Тауар бағасын алдымен 20%, ал одан кейін жаңа бағасын тағы да 25% кемітті. Тауардың бастапқы бағасын неше процент кеміткен?",
+    "options": {
+      "A": "45%",
+      "B": "40%",
+      "C": "43%",
+      "D": "42%"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_829",
+    "question": "Конустың табан радиусы 12 см, биіктігі 19 см. Конустың көлемін табыңыз.",
+    "options": {
+      "A": "\\(914\\pi\\) \\(см^3\\)",
+      "B": "\\(912\\pi\\) \\(см^3\\)",
+      "C": "\\(910\\pi \\) \\(см^3\\)",
+      "D": "\\(922\\pi\\) \\(см^3\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_617",
+    "question": "Теңсіздікті шешіңіз: \n\\(3sin^22x+7cos2x-3≥0\\)",
+    "options": {
+      "A": "\\([-\\frac\\pi4+\\pi k;\\frac\\pi4+\\pi k];\\:k\\in Z\\)",
+      "B": "\\((-\\frac\\pi6+\\pi k;-\\frac\\pi4+\\frac{\\pi k}2);\\:k\\in Z\\)",
+      "C": "\\([\\frac\\pi6+2\\pi k;\\frac\\pi3+2\\pi k];\\:k\\in Z\\)",
+      "D": "\\([-\\frac\\pi4+2\\pi k;\\frac\\pi4+2\\pi k];\\:k\\in Z\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_360",
+    "question": "Өрнектің мәнін тиімді тәсілмен табыңыз.\n(1819 + z) + 3239, мұндағы z = 2761",
+    "options": {
+      "A": "7819",
+      "B": "7814",
+      "C": "7815",
+      "D": "7812"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_921",
+    "question": "5, 7, 9 сандарын пайдаланып, қанша дұрыс бөлшек жазуға болады?",
+    "options": {
+      "A": "4",
+      "B": "6",
+      "C": "3",
+      "D": "5"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_871",
+    "question": "Егер \\(ab+c^2=5\\) болса, онда \\((a+c)(b+c)+(a-c)(b-c)\\) өрнегінің мәні неге тең?",
+    "options": {
+      "A": "\\(-5\\)",
+      "B": "\\(10\\)",
+      "C": "\\(-10\\)",
+      "D": "\\(5\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_798",
+    "question": "Әлияның ойлаған санын (– 6)-ға көбейтіп, оған \\(8{4\\over5}\\) – і қосқанда, қосынды (– 67,4)-ке тең болды. Әлия қандай сан ойлады?",
+    "options": {
+      "A": "– 12,7",
+      "B": "12,6",
+      "C": "12,7",
+      "D": "– 12,6"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_782",
+    "question": "0,3(2) периодты ондық бөлшегін артығымен алынған 0,001 – ге дейінгі ондық жуықтауын жазыңыз.",
+    "options": {
+      "A": "0,333",
+      "B": "0,323",
+      "C": "0,4",
+      "D": "0,33"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_581",
+    "question": "Қайықтың меншікті жылдамдығы 7,85 \\(\\frac{км}{сағ}\\). Ол өзенде ағыспен жүзіп бара жатыр. Ағыстың жылдамдығы 2,6 \\(\\frac{км}{сағ}\\) болса, қайық қанша уақытта 12,54 км қашықтықты жүзіп өтеді?",
+    "options": {
+      "A": "1,3 сағ",
+      "B": "1,2 сағ",
+      "C": "1 сағ",
+      "D": "1,1 сағ"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_836",
+    "question": "Теңсіздікті шешіңіз.\n\\(|x-3|+\\frac{2}{3}x<2,5\\)",
+    "options": {
+      "A": "x < 2; x < 3",
+      "B": "x < 1,5; x > 3,3",
+      "C": "x < 7; x < 2",
+      "D": "x < 7; x < 9"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_221",
+    "question": "Көбейтуді орындаңыз.\n(5 · 3,16) · 4",
+    "options": {
+      "A": "3,16",
+      "B": "31,6",
+      "C": "63,2",
+      "D": "6,32"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_334",
+    "question": "\\(a\\)-ның қандай мәндерінде \\(A(3;a)\\) нүктесі \\(y=\\frac{1}{5}x^2\\) функциясының графигінде жатады?",
+    "options": {
+      "A": "\\(a = 1,8\\)",
+      "B": "\\(a = 5\\)",
+      "C": "\\(a = –5\\)",
+      "D": "\\(a = 9\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_113",
+    "question": "Теңдеуді шешіңіз.\n \\(y^2-2\\frac{1}{4}=0\\)",
+    "options": {
+      "A": "\\(-\\frac{3}{2};\\frac{3}{2}\\)",
+      "B": "\\(-\\frac{3}{2}\\)",
+      "C": "\\(\\frac{9}{4}\\)",
+      "D": "\\(\\frac{3}{2}\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_262",
+    "question": "\\(\\sin x\\cos x\\geq0\\)",
+    "options": {
+      "A": "\\([\\frac{\\pi}{6}+2\\pi k;\\ \\frac{5\\pi}{6}+2\\pi k]\\)",
+      "B": "\\([\\frac{\\pi}{6}+\\frac{\\pi}{2}k;\\ -\\frac{\\pi}{6}+\\frac{\\pi}{2}k]\\)",
+      "C": "\\([\\pi k;\\ \\frac{\\pi}{2}+\\pi k]\\)",
+      "D": "\\([\\frac{\\pi}{6}+2\\pi k]\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_411",
+    "question": "\\(y=x^{2017}+2018\\) функциясының өсу аралығы",
+    "options": {
+      "A": "\\([0; +\\infty)\\)",
+      "B": "\\((–\\infty; 0]\\)",
+      "C": "\\((–\\infty;2018]\\)",
+      "D": "\\((–\\infty;+\\infty)\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_660",
+    "question": "15° қанша радиан?",
+    "options": {
+      "A": "\\(\\frac{11\\pi}{2}\\)",
+      "B": "\\(-\\frac{\\pi}{12}\\)",
+      "C": "\\(\\frac{3\\pi}{2}\\)",
+      "D": "\\(\\frac{\\pi}{12}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_016",
+    "question": "Арифметикалық прогрессияның \\(a_4=10,a_9=20\\) болса, осы прогрессияның айырмасын табыңыз.",
+    "options": {
+      "A": "4",
+      "B": "7",
+      "C": "2",
+      "D": "9"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_680",
+    "question": "\\(AB\\) түзуі \\(\\alpha\\) жазықтығын \\(30°\\)–бұрышпен қиып өтеді. \\(AA_1\\)– перпендикуляр, \\(BA_1-AB\\)-ның \\(\\alpha\\) жазықтығындағы проекциясы. Егер \\(AB = 32 \\:м\\) болса, \\(AA_1\\) перпендикулярының ұзындығын табыңыз.",
+    "options": {
+      "A": "18 м",
+      "B": "16 м",
+      "C": "15 м",
+      "D": "25 м"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_001",
+    "question": "Қосындыны табыңыз:  \\(-3,5+{{3}\\over{8}}-0,75+1{{1}\\over{4}}-6{{7}\\over{8}}\\)",
+    "options": {
+      "A": "\\(10,5\\)",
+      "B": "\\(-11{1\\over8}\\)",
+      "C": "\\(-1{5\\over8}\\)",
+      "D": "\\(-9{1\\over2}\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_038",
+    "question": "Арифметикалық прогрессия берілген. Егер \\(a_3 = 8, a_4 = 5, S_n = 28\\) болса, n-ді табыңыз.",
+    "options": {
+      "A": "8",
+      "B": "12",
+      "C": "6",
+      "D": "10"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_596",
+    "question": "tg75\\(^\\circ\\) = ?",
+    "options": {
+      "A": "\\(-1\\)",
+      "B": "\\(2-\\sqrt{3}\\)",
+      "C": "\\(2+\\sqrt{3}\\)",
+      "D": "\\(1+\\sqrt{2}\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_150",
+    "question": "Шебер тапсырманы а сағатта орындайды, ал шәкірті b сағатта орындайды. Егер екеуі бірігіп істесе, олар тапсырманы неше сағатта орындайды? а = 4, b = 6 болғандағы мәнін есептеңіз.",
+    "options": {
+      "A": "2,4 сағ",
+      "B": "2,5 сағ",
+      "C": "2,8 сағ",
+      "D": "2,6 сағ"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_802",
+    "question": "Өрнектің мәнін табыңыз.\n \\(0,027x^3 + 1,08x^2y + 14,4xy^2 + 64y^3\\). Мұндағы: \\(x = – 10\\), \\(y = 1\\).",
+    "options": {
+      "A": "\\(9\\)",
+      "B": "\\(10\\)",
+      "C": "\\(1\\)",
+      "D": "\\(2\\)"
+    },
+    "correct_letter": "C",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_385",
+    "question": "Қаламсап бағасы 15 теңге, Айнұрда 20 теңгелік тиындар ғана бар. Егер сатушыда қайтаратын ақша болмаса, ол ең аз дегенде қанша қаламсап алу керек?",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "5",
+      "D": "6"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_189",
+    "question": "\\(A(-2;-5)\\)  нүктесі  \\(x =kx^2+8x+b\\) параболасының төбесі болса, k мен b-ның мәнін табыңыз.",
+    "options": {
+      "A": "k = 2; b = – 1",
+      "B": "k = –2; b = 1",
+      "C": "k = 1; b = 1",
+      "D": "k = 2; b = 1"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_835",
+    "question": "Есептеңіз.\n \\(|-5,6|\\cdot9\\cdot|-1,5|\\over(-2,7)\\cdot(-0,8)\\cdot|-1,4|\\)",
+    "options": {
+      "A": "250",
+      "B": "2,5",
+      "C": "0,25",
+      "D": "25"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_594",
+    "question": "7 кг женттің құны 2450 теңге болса, женттің бағасы неше теңге?",
+    "options": {
+      "A": "370 тг",
+      "B": "350 тг",
+      "C": "360 тг",
+      "D": "340 тг"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_076",
+    "question": "Өрнекті ықшамдаңыз.\n \\((2\\sqrt{a}+\\sqrt{b})(\\sqrt{a}-5\\sqrt{b})\\)",
+    "options": {
+      "A": "\\(2a+5b-9\\sqrt{ab}\\)",
+      "B": "\\(2a-5b-9\\sqrt{ab}\\)",
+      "C": "\\(2a-5b+9\\sqrt{ab}\\)",
+      "D": "\\(2a+5b-\\sqrt{ab}\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_177",
+    "question": "Дорбадағы 24 кәмпиттің \\(\\frac{1}{4}\\) бөлігі балаларға таратылып берілді. Дорбада неше кәмпит қалды?",
+    "options": {
+      "A": "18",
+      "B": "20",
+      "C": "6",
+      "D": "12"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_774",
+    "question": "Көбейтуді орындаңыз.\n\\(\\frac{x^4}{y^3}\\cdot\\frac{y^2}{x^3}\\)",
+    "options": {
+      "A": "\\(\\frac{y}{x}\\)",
+      "B": "\\(\\frac{x}{y}\\)",
+      "C": "\\(\\frac{1}{y}\\)",
+      "D": "\\(x\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_833",
+    "question": "Базарға әкелінген қарбыздарды он-оннан бөлсек те, он екі-он екіден бөлсек те, қарбыз артық қалмайды. Базарға ең аз дегенде неше қарбыз әкелінді?",
+    "options": {
+      "A": "60",
+      "B": "72",
+      "C": "48",
+      "D": "50"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_987",
+    "question": "Көбейтіндіні түрлендіріңіз.\n sin4α · cos2α – sinα · cosα = ?",
+    "options": {
+      "A": "\\(\\frac{1}{3}\\sin6\\alpha\\)",
+      "B": "\\(\\frac{1}{2}\\sin6\\alpha\\)",
+      "C": "\\(1\\)",
+      "D": "\\(0\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_538",
+    "question": "\\(\\begin{cases}\\sin x>0\\\\\\cos x>0\\end{cases}\\)",
+    "options": {
+      "A": "\\(x\\in(2\\pi k;\\ \\frac{\\pi}{2}+2\\pi k),\\ \\ k\\in Z \\)",
+      "B": "\\(x\\in(-\\frac{\\pi}{2}+2\\pi k;\\ \\frac{\\pi}{2}+2\\pi k),\\ \\ k\\in Z \\)",
+      "C": "\\(x\\in(-\\frac{\\pi}{4}+2\\pi k;\\ \\frac{2\\pi}{3}+2\\pi k),\\ \\ k\\in Z \\)",
+      "D": "\\(x\\in(2\\pi k;\\ \\frac{2\\pi}{3}+2\\pi k),\\ \\ k\\in Z \\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_630",
+    "question": "Бөлшектерді өсу ретімен жазыңыз: \\(0,125; 0,56; \\frac2{25};\\frac{47}{100};\\frac{13}{100}\\)",
+    "options": {
+      "A": "\\(\\frac{13}{100};\\frac2{25};0,125; \\frac{47}{100};0,56\\)",
+      "B": "\\(\\frac2{25};\\frac{13}{100};0,125;\\frac{47}{100};0,56\\)",
+      "C": "\\(0,125;0,56;\\frac2{25};\\frac{47}{100};\\frac{13}{100}\\)",
+      "D": "\\(\\frac2{25};0,125;\\frac{13}{100};\\frac{47}{100};0,56\\)"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_690",
+    "question": "Диагоналі \\(6\\sqrt3\\) болатын кубқа сырттай сызылған сфераның бетінің ауданы \\((\\pi=3,14)\\)",
+    "options": {
+      "A": "280,24",
+      "B": "372,14",
+      "C": "175,36",
+      "D": "339,12"
+    },
+    "correct_letter": "D",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_333",
+    "question": "b-ның қандай мәнінде \\(4x^2+2x-b=0\\)\nтеңдеуінің бір түбірі болады?",
+    "options": {
+      "A": "0,5",
+      "B": "– 0,25",
+      "C": "–0,5",
+      "D": "0,25"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_889",
+    "question": "\\(3^{4\\cdot k}\\) саны қандай цифрмен аяқталады?",
+    "options": {
+      "A": "\\(1\\)",
+      "B": "\\(3\\)",
+      "C": "\\(9\\)",
+      "D": "\\(7\\)"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_418",
+    "question": "Көпмүше түріне келтіріңіз.\n \\(a(a+b)-b(a-b)+2(b-a)\\)",
+    "options": {
+      "A": "\\(a^2+b^2-2a\\)",
+      "B": "\\(a^2+b^2+2b-2a\\)",
+      "C": "\\(a^2+b^2+2b\\)",
+      "D": "\\(a^2+b^2\\)"
+    },
+    "correct_letter": "B",
+    "source": "Math (High School in kaz)"
+  },
+  {
+    "id": "kk_847",
+    "question": "Өрнекті ықшамдаңыз.\n  \\(-2{{3}\\over{8}}(4c+{{8}\\over{19}})+9{{1}\\over{2}}c\\) .",
+    "options": {
+      "A": "– 1",
+      "B": "2",
+      "C": "1",
+      "D": "0"
+    },
+    "correct_letter": "A",
+    "source": "Math (High School in kaz)"
+  }
+]
